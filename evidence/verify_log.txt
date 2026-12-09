@@ -1,0 +1,62 @@
+﻿[2026-12-09 10:43:05] Starting verification of: D:\Amazon_India_Dashboard_Project\output\Amazon_India_Sales_Dashboard.xlsx
+[2026-12-09 10:43:05] Launching desktop Microsoft Excel 16 (read-only) to verify workbook...
+[2026-12-09 10:43:09] PASS | Desktop Microsoft Excel 16 Attached | Name=Microsoft Excel, Version=16.0, Build=20625
+[2026-12-09 10:43:09] PASS | Worksheets Exist | Sheets: Dashboard, Pivot_Engine, Data
+[2026-12-09 10:43:10] PASS | Dashboard Visible | Visible=-1
+[2026-12-09 10:43:10] PASS | Data Visible | Visible=-1
+[2026-12-09 10:43:10] PASS | Pivot_Engine Hidden | Visible=0
+[2026-12-09 10:43:10] PASS | Opening Active Sheet is Dashboard | ActiveSheet=Dashboard
+[2026-12-09 10:43:10] PASS | SalesData Table Exists | Range=$A$1:$V$10001
+[2026-12-09 10:43:10] PASS | SalesData Row Count | Rows=10000
+[2026-12-09 10:43:10] PASS | SalesData Column Count | Cols=22
+[2026-12-09 10:43:10] PASS | Order_Date is Numeric Excel Date | Value2=45394, Fmt=yyyy-mm-dd
+[2026-12-09 10:43:10] PASS | Unique Order_IDs = 10,000 | Unique=10000
+[2026-12-09 10:43:10] PASS | PivotTables Count on Pivot_Engine | Count=16
+[2026-12-09 10:43:10] PASS | Shared PivotCache Count | PivotCaches=1
+[2026-12-09 10:43:10] PASS | RefreshAll Executed Cleanly
+[2026-12-09 10:43:10] PASS | PivotCharts Count on Dashboard | ChartObjects=15
+[2026-12-09 10:43:11] PASS | All Charts Linked to PivotLayout (Native PivotCharts)
+[2026-12-09 10:43:11] PASS | All Charts Have Titles
+[2026-12-09 10:43:11] PASS | Zero Chart Overlaps
+[2026-12-09 10:43:11] PASS | SlicerCaches Count = 5 | SlicerCaches=5
+[2026-12-09 10:43:11]   SlicerCache[1]: Source=Order_Year, ConnectedPivots=16, FilterCleared=True
+[2026-12-09 10:43:11]   SlicerCache[2]: Source=Category, ConnectedPivots=16, FilterCleared=True
+[2026-12-09 10:43:11]   SlicerCache[3]: Source=Payment_Method, ConnectedPivots=16, FilterCleared=True
+[2026-12-09 10:43:11]   SlicerCache[4]: Source=Fulfillment, ConnectedPivots=16, FilterCleared=True
+[2026-12-09 10:43:11]   SlicerCache[5]: Source=Ship_State, ConnectedPivots=16, FilterCleared=True
+[2026-12-09 10:43:11] PASS | All 5 SlicerCaches Connected to All 16 PivotTables
+[2026-12-09 10:43:11] PASS | All Slicers Unfiltered on Open
+[2026-12-09 10:43:12] PASS | Zero Formula Errors Across Dashboard and Data | Errors=0
+[2026-12-09 10:43:12] PASS | KPI Total Sales (B18) | Actual=15,57,89,893.8900, Expected=15,57,89,893.8900, Diff=0.000000
+[2026-12-09 10:43:12] PASS | KPI Total Profit (F18) | Actual=3,31,67,008.4900, Expected=3,31,67,008.4900, Diff=0.000000
+[2026-12-09 10:43:12] PASS | KPI Total Orders (J16) | Actual=10,000.0000, Expected=10,000.0000, Diff=0.000000
+[2026-12-09 10:43:12] PASS | KPI Total Units (N16) | Actual=24,926.0000, Expected=24,926.0000, Diff=0.000000
+[2026-12-09 10:43:12] PASS | KPI AOV (R18) | Actual=15,578.9894, Expected=15,578.9894, Diff=0.000000
+[2026-12-09 10:43:12] PASS | KPI Gross Profit Margin % (V16) | Actual=0.2129, Expected=0.2129, Diff=0.000000
+[2026-12-09 10:43:12] PASS | KPI Deliv+Ship Margin % (V18) | Actual=0.2367, Expected=0.2367, Diff=0.000000
+[2026-12-09 10:43:12] PASS | KPI Delivered Orders (B78) | Actual=8,147.0000, Expected=8,147.0000, Diff=0.000000
+[2026-12-09 10:43:12] PASS | KPI Shipped Orders (F78) | Actual=868.0000, Expected=868.0000, Diff=0.000000
+[2026-12-09 10:43:12] PASS | KPI Returned Orders (J78) | Actual=485.0000, Expected=485.0000, Diff=0.000000
+[2026-12-09 10:43:12] PASS | KPI Cancelled Orders (N78) | Actual=500.0000, Expected=500.0000, Diff=0.000000
+[2026-12-09 10:43:12] PASS | KPI Return Rate % (J80) | Actual=0.0485, Expected=0.0485, Diff=0.000000
+[2026-12-09 10:43:12] PASS | KPI Cancellation Rate % (N80) | Actual=0.0500, Expected=0.0500, Diff=0.000000
+[2026-12-09 10:43:12] PASS | KPI At-Risk Sales (R80) | Actual=1,56,48,742.6400, Expected=1,56,48,742.6400, Diff=0.000000
+[2026-12-09 10:43:12] PASS | KPI Completed Sales (V80) | Actual=14,01,41,151.2500, Expected=14,01,41,151.2500, Diff=0.000000
+[2026-12-09 10:43:12] Exporting Dashboard PDF preview to D:\Amazon_India_Dashboard_Project\evidence\dashboard_preview.pdf...
+[2026-12-09 10:43:15] PASS | PDF Preview Exported | Size=440133 bytes
+[2026-12-09 10:43:15] Running interactive slicer cross-filtering tests...
+[2026-12-09 10:43:15] PASS | Slicer Filter [2025 + Electronics] Orders | Actual=1,108.0000, Expected=1,108.0000, Diff=0.000000
+[2026-12-09 10:43:15] PASS | Slicer Filter [2025 + Electronics] Units | Actual=2,744.0000, Expected=2,744.0000, Diff=0.000000
+[2026-12-09 10:43:15] PASS | Slicer Filter [2025 + Electronics] Sales | Actual=4,52,76,237.3800, Expected=4,52,76,237.3800, Diff=0.000000
+[2026-12-09 10:43:15] PASS | Slicer Filter [2025 + Electronics] Profit | Actual=96,12,227.2600, Expected=96,12,227.2600, Diff=0.000000
+[2026-12-09 10:43:15] PASS | Slicer Filter [2025 + Electronics] Returned | Actual=65.0000, Expected=65.0000, Diff=0.000000
+[2026-12-09 10:43:15] PASS | Slicer Filter [2025 + Electronics] Cancelled | Actual=49.0000, Expected=49.0000, Diff=0.000000
+[2026-12-09 10:43:15] PASS | Slicer Filter Updates Top10 PivotTable | VisibleProductRows=5
+[2026-12-09 10:43:16] PASS | Slicer Sparse [Pantry + Rajasthan] Orders | Actual=56.0000, Expected=56.0000, Diff=0.000000
+[2026-12-09 10:43:16] PASS | Slicer Sparse [Pantry + Rajasthan] Sales | Actual=84,586.5400, Expected=84,586.5400, Diff=0.000000
+[2026-12-09 10:43:16] PASS | Slicer Sparse [Pantry + Rajasthan] Profit | Actual=16,950.5400, Expected=16,950.5400, Diff=0.000000
+[2026-12-09 10:43:16] PASS | Slicer Sparse [Pantry + Rajasthan] Returned | Actual=1.0000, Expected=1.0000, Diff=0.000000
+[2026-12-09 10:43:16] PASS | Slicer Sparse [Pantry + Rajasthan] Cancelled | Actual=4.0000, Expected=4.0000, Diff=0.000000
+[2026-12-09 10:43:16] PASS | After Clear Slicers Orders Restored | Actual=10,000.0000, Expected=10,000.0000, Diff=0.000000
+[2026-12-09 10:43:16] PASS | After Clear Slicers Sales Restored | Actual=15,57,89,893.8900, Expected=15,57,89,893.8900, Diff=0.000000
+[2026-12-09 10:43:16] Verification Summary: 52 checks run, 0 failures.
