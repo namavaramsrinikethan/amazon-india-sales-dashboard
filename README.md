@@ -49,6 +49,16 @@ Total sales includes all order statuses. The returned/cancelled order value is s
 3. Use the slicers at the top of the Dashboard sheet to filter the KPIs and charts.
 4. Clear slicer selections to restore the all-record view.
 
+
+## Technologies Used
+
+- Microsoft Excel
+- Excel PivotTables and PivotCharts
+- Excel Slicers
+- PowerShell
+- Markdown
+- Git and GitHub
+
 ## Data and confidentiality
 
 The source sales dataset is not included in this repository. Only share the workbook, source data, or generated evidence publicly if permitted by the internship provider and the dataset owner.
